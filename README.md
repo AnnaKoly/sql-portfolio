@@ -6,14 +6,6 @@
 
 **Queries:** [`queries.sql`](queries.sql) – each query starts with a comment saying what it answers.
 
-## Findings
-
-<!-- Fill these in from your own query results. Paste a small result table for each. -->
-
-1. **Salary growth over time (Q1):** average salary went from [___] in 1985 to [___] in 2002.
-2. **Department differences (Q2):** the best-paid department today is [___] (avg [___]), the lowest is [___] (avg [___]).
-3. **Department trends (Q3):** [___]
-4. **Pay outliers (Q6):** the largest gap between one person's salary and their department average is [___], in [___].
 
 ## Notes on the approach
 
